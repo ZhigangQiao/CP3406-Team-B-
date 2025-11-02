@@ -1,8 +1,8 @@
-# CP3406-Team-B-
-Group repository for CP3406 Team B — teamwork setup, group agreement, and planning for group project.
+# CP3402-Team-B-
+Group repository for CP3402 Team B — teamwork setup, group agreement, and planning for group project.
 
 ## 🏠 Project Overview
-This project is part of **CP3406 - Content Management Systems** at **James Cook University**.  
+This project is part of **CP3402 - Content Management Systems** at **James Cook University**.  
 Our team (Team B) is developing a ****, 
 
 
